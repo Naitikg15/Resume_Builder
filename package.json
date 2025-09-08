@@ -1,0 +1,15 @@
+{
+  "name": "resume_builder",
+  "version": "1.0.0",
+  "description": "An easy to use Resume Builder for college students.",
+  "main": "server.js",
+  "scripts": {
+    "test": "npm run dev"
+  },
+  "repository": {
+    "type": "git",
+    "url": "www.github.com/Naitikg15/Resume_Builder"
+  },
+  "author": "Naitik Gupta",
+  "license": "ISC"
+}
